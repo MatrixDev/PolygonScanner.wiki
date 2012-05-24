@@ -5,6 +5,8 @@ Welcome to the PolygonScanner wiki!
 ## 2.0.1
 
 * added close button to popup
+* added diff field to popup
+* changed popup orientation
 
 ## 2.0.0
 
