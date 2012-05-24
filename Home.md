@@ -9,6 +9,7 @@ Welcome to the PolygonScanner wiki!
 * added diff field to popup
 * removed credentials from settings
 * changed popup orientation
+* changed timesheet to 15 days periods
 
 ## 2.0.0
 
