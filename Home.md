@@ -4,6 +4,7 @@ Welcome to the PolygonScanner wiki!
 
 ## 2.0.1
 
+* added version checker
 * added close button to popup
 * added diff field to popup
 * removed credentials from settings
