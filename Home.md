@@ -5,6 +5,7 @@ Welcome to the PolygonScanner wiki!
 ## 2.0.2
 
 * added refresh button
+* added datepickers for range support
 * changed dragging to allow text selection
 
 ## 2.0.1
