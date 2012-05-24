@@ -2,6 +2,11 @@ Welcome to the PolygonScanner wiki!
 
 # Change Log
 
+## 2.0.2
+
+* added refresh button
+* changed dragging to allow text selection
+
 ## 2.0.1
 
 * added version checker
