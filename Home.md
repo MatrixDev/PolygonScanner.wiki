@@ -2,6 +2,11 @@ Welcome to the PolygonScanner wiki!
 
 # Change Log
 
+## 2.0.3
+
+* fixed bug with popup appearance
+* minor ui changes
+
 ## 2.0.2
 
 * added refresh button
