@@ -4,6 +4,8 @@ Welcome to the PolygonScanner wiki!
 
 ## 2.0.3
 
+* added full autoupdate feature
+* added person out of office indicator
 * fixed bug with popup appearance
 * minor ui changes
 
