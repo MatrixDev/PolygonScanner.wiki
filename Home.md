@@ -2,6 +2,10 @@ Welcome to the PolygonScanner wiki!
 
 # Change Log
 
+## 2.0.4
+
+* added Kyiv and Kharkiv locations
+
 ## 2.0.3
 
 * added full autoupdate feature
