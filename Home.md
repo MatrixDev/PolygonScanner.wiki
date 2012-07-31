@@ -2,6 +2,11 @@ Welcome to the PolygonScanner wiki!
 
 # Change Log
 
+## 2.0.5
+* added settings screen after first install
+* added 'fill all' button to oracle
+* added 'at work' tooltip
+
 ## 2.0.4
 
 * added Kyiv and Kharkiv locations
