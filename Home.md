@@ -2,6 +2,11 @@ Welcome to the PolygonScanner wiki!
 
 # Change Log
 
+## 2.0.6
+* fixed bug with auto-fill
+* added new milestone support
+* now auto-fill will clear all fields before filling
+
 ## 2.0.5
 * added settings screen after first install
 * added 'fill all' button to oracle
