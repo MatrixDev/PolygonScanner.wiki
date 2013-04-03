@@ -2,6 +2,9 @@ Welcome to the PolygonScanner wiki!
 
 # Change Log
 
+## 2.0.7
+* fixed bug with auto-fill (not appearing)
+
 ## 2.0.6
 * fixed bug with auto-fill
 * added new milestone support
