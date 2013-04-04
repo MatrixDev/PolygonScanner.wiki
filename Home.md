@@ -2,6 +2,9 @@ Welcome to the PolygonScanner wiki!
 
 # Change Log
 
+## 2.1.0
+* added support for non-Windows OSs
+
 ## 2.0.7
 * fixed bug with auto-fill (not appearing)
 
