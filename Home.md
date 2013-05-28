@@ -2,6 +2,10 @@ Welcome to the PolygonScanner wiki!
 
 # Change Log
 
+## 2.2
+* added weekends
+* added ability to include/exclude days from total
+
 ## 2.1.1
 * added extraordinary events display
 
