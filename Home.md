@@ -2,6 +2,9 @@ Welcome to the PolygonScanner wiki!
 
 # Change Log
 
+## 2.3
+* added time distribution between tasks
+
 ## 2.2
 * added weekends
 * added ability to include/exclude days from total
