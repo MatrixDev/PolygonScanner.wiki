@@ -2,6 +2,10 @@ Welcome to the PolygonScanner wiki!
 
 # Change Log
 
+## 2.3.1
+* fixed bug with removing time distribution coeficient
+* increased maximum number of tasks to 30
+
 ## 2.3
 * added time distribution between tasks
 
