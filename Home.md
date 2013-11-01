@@ -2,6 +2,9 @@ Welcome to the PolygonScanner wiki!
 
 # Change Log
 
+## 2.3.4
+* fixed bug with daylight saving time
+
 ## 2.3.3
 * fixed date range bug
 
