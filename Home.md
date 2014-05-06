@@ -2,6 +2,14 @@ Welcome to the PolygonScanner wiki!
 
 # Change Log
 
+## 2.4.1
+* added link to Chrome Store to options
+
+## 2.4.0
+* added Mykolaiv location
+
+## 2.3.5
+* fixed autofill bug caused by Oracle update
 ## 2.3.4
 * fixed bug with daylight saving time
 
