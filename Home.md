@@ -2,6 +2,9 @@ Welcome to the PolygonScanner wiki!
 
 # Change Log
 
+## 2.5.0
+* moved to new polygon API
+
 ## 2.4.1
 * added link to Chrome Store to options
 
