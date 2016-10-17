@@ -2,6 +2,9 @@ Welcome to the PolygonScanner wiki!
 
 # Change Log
 
+## 2.5.1
+* fixed auto-fill functionality
+
 ## 2.5.0
 * moved to new polygon API
 
