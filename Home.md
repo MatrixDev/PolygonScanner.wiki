@@ -2,6 +2,9 @@ Welcome to the PolygonScanner wiki!
 
 # Change Log
 
+## 2.5.2
+* fixed last day values
+
 ## 2.5.1
 * fixed auto-fill functionality
 
