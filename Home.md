@@ -2,6 +2,9 @@ Welcome to the PolygonScanner wiki!
 
 # Change Log
 
+## 2.6.0
+* added time multiplier for multiple projects
+
 ## 2.5.2
 * fixed last day values
 
